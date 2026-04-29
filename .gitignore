@@ -1,0 +1,12 @@
+node_modules
+.next
+.env*.local
+.DS_Store
+*.log
+logs
+dist
+out
+.vercel
+next-env.d.ts
+.pm2
+.turbo

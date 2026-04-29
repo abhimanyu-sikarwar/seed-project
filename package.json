@@ -1,0 +1,25 @@
+{
+  "name": "mcharge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "mcharge — AI rounds companion for Indian doctors. Monorepo root.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "build:wireframe": "turbo run build --filter=@mcharge/wireframe",
+    "build:landing": "turbo run build --filter=@mcharge/landing",
+    "deploy:wireframe": "npm run build:wireframe && pm2 startOrReload ecosystem.config.js --only mcharge-wireframe --env prod",
+    "deploy:landing": "npm run build:landing && pm2 startOrReload ecosystem.config.js --only mcharge-landing --env prod",
+    "deploy:prod": "turbo run build --filter=@mcharge/wireframe --filter=@mcharge/landing && pm2 startOrReload ecosystem.config.js --env prod"
+  },
+  "devDependencies": {
+    "turbo": "^2.9.6"
+  },
+  "packageManager": "npm@11.13.0"
+}
