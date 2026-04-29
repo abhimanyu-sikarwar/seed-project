@@ -8,7 +8,7 @@ export function OnboardingScreen() {
           // 01 · onboarding
         </div>
         <h1 className="font-display text-4xl text-ink mt-2 leading-[1.05]">
-          m<em className="italic text-coral-600">charge</em>
+          seed<em className="italic text-coral-600">-project</em>
         </h1>
         <p className="text-xs text-ink/70 mt-2 leading-relaxed">
           AI-assisted discharge summary drafts from photos of handwritten case

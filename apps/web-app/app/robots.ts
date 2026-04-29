@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://mcharge.in/sitemap.xml",
-    host: "https://mcharge.in",
+    sitemap: "https://example.com/sitemap.xml",
+    host: "https://example.com",
   };
 }

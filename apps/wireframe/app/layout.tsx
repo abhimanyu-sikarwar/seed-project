@@ -17,9 +17,8 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "mcharge — wireframe board",
-  description:
-    "mcharge — AI-assisted discharge summary drafts from photos of handwritten case sheets. Wireframe board.",
+  title: "seed-project — wireframe board",
+  description: "Wireframe board.",
 };
 
 export default function RootLayout({

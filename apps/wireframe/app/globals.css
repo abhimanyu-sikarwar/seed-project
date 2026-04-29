@@ -3,7 +3,7 @@
 /*
  * In Tailwind v4, design tokens live in CSS under @theme — not a JS config.
  * Content sources are auto-detected inside the project; @source brings in
- * sibling workspace packages (the @mcharge/ui package below).
+ * sibling workspace packages (the @seed-project/ui package below).
  */
 @source "../../../packages/ui/src/**/*.{js,ts,jsx,tsx,mdx}";
 

@@ -2,7 +2,7 @@
 
 /*
  * Tailwind v4 — design tokens live in @theme. @source brings in the
- * @mcharge/ui package so utility classes used inside shared components
+ * @seed-project/ui package so utility classes used inside shared components
  * compile into this app's CSS.
  */
 @source "../../../packages/ui/src/**/*.{js,ts,jsx,tsx,mdx}";

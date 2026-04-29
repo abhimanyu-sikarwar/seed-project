@@ -1,8 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "nodejs";
-export const alt =
-  "mcharge — a rounds companion for the handwritten-case-sheet era";
+export const alt = "seed-project";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -42,50 +41,30 @@ export default function OpenGraphImage() {
               "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
           }}
         >
-          <div style={{ display: "flex" }}>// rounds companion</div>
-          <div style={{ display: "flex" }}>early access</div>
+          <div style={{ display: "flex" }}>// seed project</div>
+          <div style={{ display: "flex" }}>placeholder</div>
         </div>
 
         <div
           style={{
             display: "flex",
-            flexDirection: "column",
-            gap: 28,
+            alignItems: "baseline",
+            fontSize: 220,
+            lineHeight: 1,
+            letterSpacing: -6,
+            fontWeight: 700,
           }}
         >
+          <div style={{ display: "flex" }}>seed</div>
           <div
             style={{
               display: "flex",
-              alignItems: "baseline",
-              fontSize: 220,
-              lineHeight: 1,
-              letterSpacing: -6,
-              fontWeight: 700,
+              color: CORAL,
+              fontStyle: "italic",
+              fontWeight: 600,
             }}
           >
-            <div style={{ display: "flex" }}>m</div>
-            <div
-              style={{
-                display: "flex",
-                color: CORAL,
-                fontStyle: "italic",
-                fontWeight: 600,
-              }}
-            >
-              charge
-            </div>
-          </div>
-          <div
-            style={{
-              display: "flex",
-              fontSize: 36,
-              lineHeight: 1.2,
-              color: INK,
-              maxWidth: 920,
-              fontWeight: 500,
-            }}
-          >
-            a rounds companion for the handwritten-case-sheet era.
+            -project
           </div>
         </div>
 
@@ -104,15 +83,11 @@ export default function OpenGraphImage() {
               "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
           }}
         >
-          <div style={{ display: "flex" }}>mcharge.in</div>
-          <div style={{ display: "flex" }}>
-            DPDP-aligned · zero data retention
-          </div>
+          <div style={{ display: "flex" }}>example.com</div>
+          <div style={{ display: "flex" }}>web-app</div>
         </div>
       </div>
     ),
-    {
-      ...size,
-    },
+    { ...size },
   );
 }

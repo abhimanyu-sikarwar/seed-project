@@ -29,8 +29,8 @@ import {
   ErrorBlurScreen,
   ErrorExtractionScreen,
   SubscriptionScreen,
-} from "@mcharge/ui/screens";
-import type { ScreenEntry } from "@mcharge/ui";
+} from "@seed-project/ui/screens";
+import type { ScreenEntry } from "@seed-project/ui";
 
 export type { ScreenEntry };
 

@@ -29,7 +29,7 @@ const nextConfig = {
     root: path.join(__dirname, '..', '..'),
   },
   experimental: {
-    optimizePackageImports: ['@mcharge/ui'],
+    optimizePackageImports: ['@seed-project/ui'],
   },
   async headers() {
     return [

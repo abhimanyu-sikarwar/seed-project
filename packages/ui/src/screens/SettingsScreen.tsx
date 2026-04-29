@@ -79,7 +79,7 @@ export function SettingsScreen() {
       </div>
 
       <div className="px-6 pb-6 pt-3 border-t border-sand bg-bone/30 flex items-center justify-between text-[10px] font-mono uppercase tracking-[0.15em] text-ink/75">
-        <span>mcharge v0.1 · build 042</span>
+        <span>seed-project v0.1 · build 042</span>
         <span className="text-coral-700">Sign out</span>
       </div>
     </div>

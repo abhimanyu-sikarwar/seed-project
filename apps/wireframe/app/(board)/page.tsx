@@ -1,4 +1,4 @@
-import { ScreensGrid } from "@mcharge/ui";
+import { ScreensGrid } from "@seed-project/ui";
 import { screens } from "../screens-data";
 
 export default function BoardPage() {
@@ -6,7 +6,7 @@ export default function BoardPage() {
     <>
       <section className="mt-6 mb-10">
         <div className="text-xs font-mono uppercase tracking-[0.3em] text-coral-500">
-          // mcharge · wireframe board · v0.2
+          // seed-project · wireframe board · v0.2
         </div>
         <h1 className="font-display text-6xl md:text-7xl xl:text-8xl text-ink mt-4 leading-[0.95] max-w-5xl">
           A rounds companion for the{" "}

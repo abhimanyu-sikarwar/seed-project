@@ -3,9 +3,9 @@ import { Nav } from "../components/sections/Nav";
 import { Footer } from "../components/sections/Footer";
 
 export const metadata: Metadata = {
-  title: "Changelog — mcharge",
+  title: "Changelog — seed-project",
   description:
-    "What changed and when. Material product, privacy, and security updates to mcharge.",
+    "What changed and when. Material product, privacy, and security updates to seed-project.",
 };
 
 type Entry = {

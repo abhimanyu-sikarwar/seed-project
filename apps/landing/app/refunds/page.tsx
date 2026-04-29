@@ -1,90 +1,88 @@
 import type { Metadata } from "next";
-import {
-  LegalLayout,
-  LegalSection,
-} from "../components/sections/LegalLayout";
 
 export const metadata: Metadata = {
-  title: "Refunds & cancellation — mcharge",
-  description:
-    "How to cancel an mcharge subscription and when refunds apply. Pro-rated where required by law, no questions for the first seven days.",
+  title: "Refunds and cancellation",
+  description: "How to cancel a subscription and when refunds apply.",
 };
 
 export default function RefundsPage() {
   return (
-    <LegalLayout
-      eyebrow="refunds & cancellation"
-      title={
-        <>
-          Cancel any time.{" "}
-          <em className="italic text-coral-600">No retention games.</em>
-        </>
-      }
-      lede="A tool for clinical work has to be easy to leave, not just easy to start. Here is how cancellation and refunds actually work."
-      updated="29 Apr 2026"
-    >
-      <LegalSection heading="1. Early-access period">
-        <p>
-          During early access, mcharge may be free or offered at a founder
-          price. If you were charged anything during early access, write to{" "}
-          <a className="underline" href="mailto:hi@mcharge.in">
-            hi@mcharge.in
-          </a>{" "}
-          within seven (7) days of the charge for a full refund — no reasons
-          required.
-        </p>
-      </LegalSection>
+    <main className="max-w-3xl mx-auto px-6 md:px-10 py-16 md:py-20">
+      <div className="text-xs font-mono uppercase tracking-[0.3em] text-ink/60">
+        refunds &amp; cancellation
+      </div>
+      <h1 className="font-display text-4xl md:text-5xl text-ink mt-4 leading-tight tracking-tight">
+        Refunds and cancellation
+      </h1>
+      <p className="mt-3 text-sm text-ink/55 font-mono uppercase tracking-[0.2em]">
+        Last updated: TBD
+      </p>
+      <p className="mt-6 text-base md:text-lg text-ink/70 leading-relaxed">
+        This page describes how cancellations and refunds work. Replace this
+        template with your actual policy before going live.
+      </p>
 
-      <LegalSection heading="2. Monthly plans">
+      <Section heading="1. Cancellation">
         <p>
-          You can cancel a monthly plan from settings or by writing to us at
-          any time. Cancellation takes effect at the end of the current
-          billing cycle. We do not pro-rate monthly subscriptions, and we do
-          not refund partial months — but we also do not auto-renew anything
-          you have asked us to cancel.
+          Describe how a user can cancel a paid plan and when the
+          cancellation takes effect.
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="3. Annual plans">
+      <Section heading="2. Monthly plans">
         <p>
-          If you cancel an annual plan within fourteen (14) days of the
-          charge, we will refund the full amount. After fourteen days we
-          refund the unused portion on a pro-rated basis, less the difference
-          between the annual rate paid and the equivalent monthly rate for
-          the months already used.
+          Describe the refund treatment for monthly subscriptions
+          (e.g. no pro-rated refunds; cancel anytime; access continues until
+          the end of the billing cycle).
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="4. Failed charges and disputes">
+      <Section heading="3. Annual plans">
         <p>
-          If a charge looks wrong, write to{" "}
-          <a className="underline" href="mailto:hi@mcharge.in">
-            hi@mcharge.in
-          </a>{" "}
-          before raising a chargeback. We aim to resolve billing disputes
-          within five (5) business days.
+          Describe the refund treatment for annual subscriptions (e.g. full
+          refund within a stated window, pro-rated thereafter, etc.).
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="5. Account deletion is separate from cancellation">
+      <Section heading="4. Failed charges and disputes">
         <p>
-          Cancelling a paid plan stops future charges. It does not delete
-          your account or your drafts. You can delete the account from
-          settings, which removes drafts within thirty (30) days from
-          backups.
+          Describe how to dispute a charge and your target turnaround for
+          billing enquiries.
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="6. How to reach us">
+      <Section heading="5. Account deletion">
         <p>
-          For anything billing-related, email{" "}
-          <a className="underline" href="mailto:hi@mcharge.in">
-            hi@mcharge.in
-          </a>
-          . Mention the email address on the account and the last four digits
-          of the payment instrument so we can find the charge quickly.
+          Clarify that cancellation stops future charges but does not by
+          itself delete the account or its data.
         </p>
-      </LegalSection>
-    </LegalLayout>
+      </Section>
+
+      <Section heading="6. Contact">
+        <p>
+          Provide an email address for billing enquiries (e.g.
+          billing@example.com).
+        </p>
+      </Section>
+    </main>
+  );
+}
+
+function Section({
+  heading,
+  children,
+}: {
+  heading: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="mt-10">
+      <h2 className="font-display text-xl md:text-2xl text-ink leading-tight tracking-tight">
+        {heading}
+      </h2>
+      <div className="mt-3 space-y-3 text-base text-ink/75 leading-relaxed">
+        {children}
+      </div>
+    </section>
   );
 }

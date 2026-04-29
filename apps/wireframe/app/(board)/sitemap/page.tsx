@@ -6,7 +6,7 @@ export default function SitemapPage() {
       <section className="mt-6 mb-12">
         <div className="flex items-baseline gap-4 flex-wrap">
           <div className="text-xs font-mono uppercase tracking-[0.3em] text-coral-500">
-            // mcharge · sitemap + flow · v0.2
+            // seed-project · sitemap + flow · v0.2
           </div>
           <Link
             href="/"
@@ -61,11 +61,11 @@ function Sitemap() {
       <SectionHeader
         eyebrow="§ 01 · Sitemap"
         title="The tree"
-        blurb="mcharge — one hub (coral), two modules (mint + bone). Every flow begins at 00 Today."
+        blurb="seed-project — one hub (coral), two modules (mint + bone). Every flow begins at 00 Today."
       />
 
       <div className="mt-10 flex flex-col items-center">
-        <RootCard label="mcharge" sub="iPad Mini · 744 × 1133" />
+        <RootCard label="seed-project" sub="iPad Mini · 744 × 1133" />
         <Trunk />
         <HubCard id="00" name="Today · Home" />
         <BranchJoin />

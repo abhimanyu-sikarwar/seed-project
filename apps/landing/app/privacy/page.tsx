@@ -1,142 +1,120 @@
 import type { Metadata } from "next";
-import {
-  LegalLayout,
-  LegalSection,
-} from "../components/sections/LegalLayout";
 
 export const metadata: Metadata = {
-  title: "Privacy policy — mcharge",
+  title: "Privacy policy",
   description:
-    "How mcharge handles photographs, drafts, and account data. DPDP-aligned, zero data retention, identifiers masked client-side.",
+    "How we handle personal data, what we collect, and how to exercise your rights.",
 };
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout
-      eyebrow="privacy policy"
-      title={
-        <>
-          Privacy is the posture.{" "}
-          <em className="italic text-coral-600">Not the disclaimer.</em>
-        </>
-      }
-      lede="A teaching aid for clinical work has to earn trust before it asks for one signup. This page explains what we collect, what we never see, and how to exercise your rights under the DPDP Act, 2023."
-      updated="29 Apr 2026"
-    >
-      <LegalSection heading="1. Who we are">
-        <p>
-          mcharge is a product of Karya Labs (the “Company”, “we”, “us”), an
-          entity registered in India and operating from India. References to
-          “mcharge”, “the app”, or “the Service” mean the AI rounds companion
-          accessible at mcharge.in and any associated mobile or iPad client.
-        </p>
-        <p>
-          For data-protection enquiries, write to{" "}
-          <a className="underline" href="mailto:dpo@mcharge.in">
-            dpo@mcharge.in
-          </a>
-          . For general queries,{" "}
-          <a className="underline" href="mailto:hi@mcharge.in">
-            hi@mcharge.in
-          </a>
-          .
-        </p>
-      </LegalSection>
+    <main className="max-w-3xl mx-auto px-6 md:px-10 py-16 md:py-20">
+      <div className="text-xs font-mono uppercase tracking-[0.3em] text-ink/60">
+        privacy policy
+      </div>
+      <h1 className="font-display text-4xl md:text-5xl text-ink mt-4 leading-tight tracking-tight">
+        Privacy policy
+      </h1>
+      <p className="mt-3 text-sm text-ink/55 font-mono uppercase tracking-[0.2em]">
+        Last updated: TBD
+      </p>
+      <p className="mt-6 text-base md:text-lg text-ink/70 leading-relaxed">
+        This page describes how the Company (&ldquo;we&rdquo;, &ldquo;us&rdquo;)
+        collects, uses, and protects your personal data when you use the
+        Service. Replace this template with your actual policy before going
+        live.
+      </p>
 
-      <LegalSection heading="2. What we collect">
+      <Section heading="1. Who we are">
         <p>
-          <strong>Photographs of case sheets.</strong> When you photograph a
-          parcha or progress note, the image is streamed from your device to
-          our inference layer and immediately discarded. Nothing touches disk
-          on our servers.
+          Replace with your legal entity name, registered address, and the
+          contact email for privacy enquiries.
         </p>
-        <p>
-          <strong>Drafts and formulations.</strong> The text the model
-          produces is stored against your account so you can revisit it on
-          rounds. You can export or delete any draft at any time.
-        </p>
-        <p>
-          <strong>Account data.</strong> Name, work email, hospital, speciality,
-          and (optionally) MCI/NMC registration number. We use this to
-          gate-keep early access to clinicians.
-        </p>
-        <p>
-          <strong>Usage telemetry.</strong> Anonymous, aggregate signals about
-          which screens are opened and how often a draft is regenerated. No
-          PHI, no patient identifiers, no image bytes are ever logged.
-        </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="3. What we never see">
+      <Section heading="2. What we collect">
         <p>
-          Patient name, UHID, phone, address, and other direct identifiers
-          are redacted on-device before a single token leaves the iPad. The
-          masking happens in the client, not on our servers — so a leak on
-          our side cannot expose what we never received.
+          Describe the categories of data you collect (e.g. account data,
+          content you submit, usage telemetry, device information).
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="4. Zero data retention with model providers">
+      <Section heading="3. How we use your data">
         <p>
-          We route inference through providers that honour Zero Data
-          Retention. For Anthropic, ZDR is enabled by default via the AI
-          Gateway. No prompt, image, or completion is retained or used to
-          train any model. We will list providers and ZDR status on{" "}
-          <a className="underline" href="/security">
-            /security
-          </a>{" "}
-          as we add them.
+          Describe the purposes for processing — providing the Service,
+          authenticating users, billing, support, security, and product
+          improvement.
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="5. Where your data lives">
+      <Section heading="4. Sharing">
         <p>
-          Account data, drafts, and audit logs live in the
-          <span className="font-mono"> ap-south-1 </span>
-          (Mumbai) region. Backups stay in-region. Sub-processors who must
-          operate cross-border (for example, transactional email) are listed
-          on the security page with the categories of data they touch.
+          List the categories of third parties you share data with
+          (sub-processors, payment processors, analytics) and the purpose of
+          each.
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="6. Your rights under the DPDP Act, 2023">
+      <Section heading="5. Retention">
         <p>
-          You have the right to access, correct, and erase your personal data,
-          to nominate a representative, and to grieve a decision. See the{" "}
-          <a className="underline" href="/dpdp">
-            DPDP notice
-          </a>{" "}
-          for the precise scope, response timelines, and the Data Protection
-          Officer’s contact.
+          Describe how long you keep different categories of data and the
+          criteria you use to determine retention periods.
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="7. Cookies and local storage">
+      <Section heading="6. Your rights">
         <p>
-          We use first-party cookies for sign-in and CSRF protection. We do
-          not run third-party advertising trackers. We use privacy-respecting,
-          aggregated analytics with IP truncation.
+          Summarise the rights available to users under applicable law
+          (access, correction, deletion, portability, objection) and how to
+          exercise them.
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="8. Children">
+      <Section heading="7. Cookies">
         <p>
-          mcharge is meant for licensed clinicians. It is not directed at
-          anyone under 18. If we learn that a minor has registered, we will
-          delete the account.
+          Describe the cookies and similar technologies you use and how users
+          can control them.
         </p>
-      </LegalSection>
+      </Section>
 
-      <LegalSection heading="9. Changes">
+      <Section heading="8. Children">
         <p>
-          When we change anything material, we will note it on{" "}
-          <a className="underline" href="/changelog">
-            /changelog
-          </a>{" "}
-          and email account holders. The “Last updated” stamp at the top of
-          this page always reflects the live version.
+          State whether the Service is directed at children and what you do if
+          you learn a child has registered.
         </p>
-      </LegalSection>
-    </LegalLayout>
+      </Section>
+
+      <Section heading="9. Changes to this policy">
+        <p>
+          Describe how you communicate material changes to this policy.
+        </p>
+      </Section>
+
+      <Section heading="10. Contact">
+        <p>
+          Provide an email address for privacy enquiries (e.g.
+          privacy@example.com).
+        </p>
+      </Section>
+    </main>
+  );
+}
+
+function Section({
+  heading,
+  children,
+}: {
+  heading: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="mt-10">
+      <h2 className="font-display text-xl md:text-2xl text-ink leading-tight tracking-tight">
+        {heading}
+      </h2>
+      <div className="mt-3 space-y-3 text-base text-ink/75 leading-relaxed">
+        {children}
+      </div>
+    </section>
   );
 }

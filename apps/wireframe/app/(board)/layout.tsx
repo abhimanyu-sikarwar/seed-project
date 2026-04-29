@@ -1,4 +1,4 @@
-import { Nav, Footer } from "@mcharge/ui";
+import { Nav, Footer } from "@seed-project/ui";
 
 export default function BoardLayout({
   children,

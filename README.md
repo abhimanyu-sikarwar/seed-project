@@ -1,34 +1,34 @@
-# mcharge — monorepo
+# seed-project — monorepo
 
-**mcharge** is an AI rounds companion for doctors who work from handwritten case sheets. Two modules share the same scanner: **Case Review** (the daily-rounds hero — turns a photographed progress note into a teacher-style formulation with gaps and a management plan) and **Discharge Summary** (the day the patient goes home — sectioned draft and signed PDF).
+**seed-project** is an AI rounds companion for doctors who work from handwritten case sheets. Two modules share the same scanner: **Case Review** (the daily-rounds hero — turns a photographed progress note into a teacher-style formulation with gaps and a management plan) and **Discharge Summary** (the day the patient goes home — sectioned draft and signed PDF).
 
 Pilot: gastroenterology DM at SGPGI Lucknow.
 
 ## Monorepo layout
 
 ```
-mcharge/
+seed-project/
 ├── apps/
-│   ├── wireframe/          # @mcharge/wireframe — Next.js 16 wireframe board (routes / + /sitemap)
+│   ├── wireframe/          # @seed-project/wireframe — Next.js 16 wireframe board (routes / + /sitemap)
 │   │   └── app/
 │   │       ├── (board)/    # board + sitemap routes
-│   │       ├── screens-data.ts   # registry — imports screens from @mcharge/ui
+│   │       ├── screens-data.ts   # registry — imports screens from @seed-project/ui
 │   │       ├── globals.css       # tailwind v4 @theme + @source directives
 │   │       └── layout.tsx        # font loading
-│   └── landing/            # @mcharge/landing — Next.js 16 marketing site at mcharge.in
+│   └── landing/            # @seed-project/landing — Next.js 16 marketing site at example.com
 │       └── app/
 │           ├── components/sections/   # Hero · Origin · HowItWorks · Styles · Privacy · Pilot · Waitlist · Footer · Nav
-│           ├── globals.css            # same tailwind v4 setup; @source points at @mcharge/ui
+│           ├── globals.css            # same tailwind v4 setup; @source points at @seed-project/ui
 │           └── page.tsx               # composes all 8 sections
 ├── packages/
-│   └── ui/                 # @mcharge/ui — shared visual primitives + 30 wireframe screens
+│   └── ui/                 # @seed-project/ui — shared visual primitives + 30 wireframe screens
 │       └── src/
 │           ├── Card.tsx · Pill.tsx · TabletFrame.tsx        # primitives
 │           ├── Nav.tsx · Footer.tsx                         # board chrome
 │           ├── ScreensGrid.tsx                              # board layout (takes screens prop)
 │           ├── screens/                                     # 30 screen components
 │           ├── index.ts                                     # barrel — root exports
-│           └── screens/index.ts                             # barrel — `@mcharge/ui/screens`
+│           └── screens/index.ts                             # barrel — `@seed-project/ui/screens`
 ├── blog/                   # long-form posts
 ├── docs/                   # handoff docs (design tokens, component library, clinical sign-off…)
 ├── marketing/              # GTM playbook + agency briefs
@@ -41,15 +41,15 @@ mcharge/
 
 Turbo orchestrates builds across workspaces. New apps (mobile, marketing site, API) drop into `apps/`; new shared code (schemas, config, more ui slices) into `packages/`. Both picked up automatically by the workspace globs.
 
-### `@mcharge/ui` exports
+### `@seed-project/ui` exports
 
 ```ts
 // Primitives + chrome + layout
-import { Card, Pill, TabletFrame, Nav, Footer, ScreensGrid } from "@mcharge/ui";
-import type { ScreenEntry } from "@mcharge/ui";
+import { Card, Pill, TabletFrame, Nav, Footer, ScreensGrid } from "@seed-project/ui";
+import type { ScreenEntry } from "@seed-project/ui";
 
 // Screen components (subpath — keeps the primitives bundle slim for non-board consumers)
-import { HomeHubScreen, FormulationScreen, /* … */ } from "@mcharge/ui/screens";
+import { HomeHubScreen, FormulationScreen, /* … */ } from "@seed-project/ui/screens";
 ```
 
 Tailwind v4 sees the package via an `@source "../../../packages/ui/src/**/*.{ts,tsx}"` directive in `apps/wireframe/app/globals.css` — so utility classes used inside the package compile into the consuming app's CSS.
@@ -65,13 +65,13 @@ npm run dev        # turbo starts every workspace that has a dev script
 
 | Workspace | Port | URL | Routes |
 |---|---|---|---|
-| `@mcharge/wireframe` | 3000 | http://localhost:3000 | `/` board · `/sitemap` |
-| `@mcharge/landing` | 3001 | http://localhost:3001 | `/` marketing site |
+| `@seed-project/wireframe` | 3000 | http://localhost:3000 | `/` board · `/sitemap` |
+| `@seed-project/landing` | 3001 | http://localhost:3001 | `/` marketing site |
 
 Target one workspace directly:
 
 ```bash
-npm run dev --workspace=@mcharge/landing
+npm run dev --workspace=@seed-project/landing
 # or
 cd apps/landing && npm run dev
 ```
@@ -149,7 +149,7 @@ cd apps/landing && npm run dev
 
 ## Blog
 
-- [`blog/doctors-day-with-mcharge.md`](./blog/doctors-day-with-mcharge.md) — a gastro DM's morning round using the Case Review flow · Ankit, 25 M, 13-year chronic pancreatitis.
+- [`blog/doctors-day-with-seed-project.md`](./blog/doctors-day-with-seed-project.md) — a gastro DM's morning round using the Case Review flow · Ankit, 25 M, 13-year chronic pancreatitis.
 
 ## Go-to-market
 

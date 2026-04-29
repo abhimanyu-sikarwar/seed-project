@@ -1,8 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "nodejs";
-export const alt =
-  "mcharge — a rounds companion for the handwritten-case-sheet era";
+export const alt = "seed-project";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -42,8 +41,8 @@ export default function OpenGraphImage() {
               "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
           }}
         >
-          <div style={{ display: "flex" }}>// rounds companion</div>
-          <div style={{ display: "flex" }}>early access</div>
+          <div style={{ display: "flex" }}>// seed project</div>
+          <div style={{ display: "flex" }}>placeholder</div>
         </div>
 
         <div
@@ -63,7 +62,7 @@ export default function OpenGraphImage() {
               fontWeight: 700,
             }}
           >
-            <div style={{ display: "flex" }}>m</div>
+            <div style={{ display: "flex" }}>seed</div>
             <div
               style={{
                 display: "flex",
@@ -72,7 +71,7 @@ export default function OpenGraphImage() {
                 fontWeight: 600,
               }}
             >
-              charge
+              -project
             </div>
           </div>
           <div
@@ -85,7 +84,7 @@ export default function OpenGraphImage() {
               fontWeight: 500,
             }}
           >
-            a rounds companion for the handwritten-case-sheet era.
+            Replace this with your tagline.
           </div>
         </div>
 
@@ -104,10 +103,8 @@ export default function OpenGraphImage() {
               "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
           }}
         >
-          <div style={{ display: "flex" }}>mcharge.in</div>
-          <div style={{ display: "flex" }}>
-            DPDP-aligned · zero data retention
-          </div>
+          <div style={{ display: "flex" }}>example.com</div>
+          <div style={{ display: "flex" }}>placeholder</div>
         </div>
       </div>
     ),

@@ -2,11 +2,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    absolute:
-      "mcharge — a rounds companion for the handwritten-case-sheet era",
+    absolute: "seed-project",
   },
-  description:
-    "An AI rounds companion for doctors who work from handwritten case sheets. Photograph the parcha, get a teacher-style formulation. Early access for gastroenterology.",
+  description: "Placeholder description.",
   alternates: {
     canonical: "/",
   },
@@ -14,8 +12,13 @@ export const metadata: Metadata = {
 
 export default function LandingPage() {
   return (
-    <>
-      Home page
-    </>
+    <main className="max-w-3xl mx-auto px-6 md:px-10 py-16 md:py-20">
+      <h1 className="font-display text-4xl md:text-5xl text-ink leading-tight tracking-tight">
+        seed-project
+      </h1>
+      <p className="mt-4 text-base md:text-lg text-ink/70 leading-relaxed">
+        Replace this page with your landing copy.
+      </p>
+    </main>
   );
 }

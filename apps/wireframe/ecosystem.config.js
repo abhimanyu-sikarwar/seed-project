@@ -18,8 +18,8 @@ const ROOT = path.resolve(APP_DIR, '..', '..')
 const NEXT_BIN = path.join(ROOT, 'node_modules', 'next', 'dist', 'bin', 'next')
 
 const APPS = [
-  { name: 'mcharge-wireframe', dir: 'apps/wireframe', port: 6030 },
-  { name: 'mcharge-landing',   dir: 'apps/landing',   port: 6031 },
+  { name: 'seed-wireframe', dir: 'apps/wireframe', port: 6030 },
+  { name: 'seed-landing',   dir: 'apps/landing',   port: 6031 },
 ]
 
 function makeApp({ name, dir, port }) {
